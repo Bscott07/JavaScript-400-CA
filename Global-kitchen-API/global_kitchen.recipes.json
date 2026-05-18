@@ -1,0 +1,53 @@
+//EXPORTED FROM MONGO DB COMPASS
+[
+  {
+    "_id": {
+      "$oid": "6a09e68701b80c8b272c3242"
+    },
+    "title": "Spaghetti Carbonara",
+    "category": "Dinner",
+    "ingredients": [
+      "200g spaghetti",
+      "100g pancetta",
+      "2 large eggs",
+      "50g pecorino cheese",
+      "Black pepper"
+    ],
+    "instructions": "1. Cook pasta. 2. Fry pancetta. 3. Mix eggs and cheese. 4. Combine everything with pasta water.",
+    "cookingTime": 20,
+    "servings": 4,
+    "difficulty": "Medium",
+    "createdAt": {
+      "$date": "2026-05-17T16:02:15.052Z"
+    },
+    "updatedAt": {
+      "$date": "2026-05-17T16:02:15.052Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6a09f2be01b80c8b272c3244"
+    },
+    "title": "Chocolate Cake",
+    "category": "Dessert",
+    "ingredients": [
+      "2 cups flour",
+      "1 cup cocoa",
+      "2 cups sugar",
+      "3 eggs",
+      "1 cup butter"
+    ],
+    "instructions": "Mix ingredients. Bake at 350°F for 30 minutes.",
+    "cookingTime": 45,
+    "servings": 8,
+    "difficulty": "Medium",
+    "createdAt": {
+      "$date": "2026-05-17T16:54:22.909Z"
+    },
+    "updatedAt": {
+      "$date": "2026-05-17T16:54:22.909Z"
+    },
+    "__v": 0
+  }
+]
